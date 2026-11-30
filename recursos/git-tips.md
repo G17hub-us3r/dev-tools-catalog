@@ -10,3 +10,10 @@
 ## 3. Limpieza tras fusión
 - Borrar rama local ya fusionada: `git branch -d feat/nombre-tarea`
 - Borrar rama remota: `git push origin --delete feat/nombre-tarea`
+
+## 4. Sincronización de Fork con Upstream
+- Descargar cambios sin modificar tu rama actual: `git fetch upstream`
+- Fusionar los cambios en tu `main` local: `git merge upstream/main`
+- Subir `main` actualizado a tu fork: `git push origin main`
+
+Autor: **Alvaro Becerra** (`@G17hub-us3r`)
